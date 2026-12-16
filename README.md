@@ -64,3 +64,11 @@ scoop update writerslogic
 ## License
 
 The WritersProof CLI is licensed under the GNU Affero General Public License v3.0.
+
+## Contributing
+
+[See the contribution guidelines.](CONTRIBUTING.md)
+
+## Security
+
+[Report vulnerabilities through the security policy.](SECURITY.md)
